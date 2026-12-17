@@ -1,0 +1,16 @@
+Modelo,Fold,AUC
+Logística L1,1,0.9814241486068112
+Logística L1,2,0.9974200206398349
+Logística L1,3,1.0
+Logística L1,4,0.9979360165118679
+Logística L1,5,0.998452012383901
+Logística L2 (plantilla),1,0.9840041279669763
+Logística L2 (plantilla),2,0.9969040247678018
+Logística L2 (plantilla),3,1.0
+Logística L2 (plantilla),4,0.9948400412796697
+Logística L2 (plantilla),5,0.9979360165118679
+"Logística L2 (liblinear, control)",1,0.9845201238390093
+"Logística L2 (liblinear, control)",2,0.9953560371517027
+"Logística L2 (liblinear, control)",3,1.0
+"Logística L2 (liblinear, control)",4,0.9958720330237358
+"Logística L2 (liblinear, control)",5,0.998452012383901

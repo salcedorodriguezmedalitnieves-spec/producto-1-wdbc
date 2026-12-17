@@ -1,0 +1,5 @@
+Auditoría complementaria L1–L2, independiente del notebook del docente.
+Desde la raíz del repositorio: python resultados/auditoria_l1_l2/auditoria_l1.py
+Entorno original: scikit-learn 1.8.0, numpy y pandas.
+El script lee datos/datos_wdbc.csv y escribe sus tres CSV en esta carpeta.
+No sustituye las cinco tablas oficiales de resultados/semana3.

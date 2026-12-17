@@ -1,0 +1,91 @@
+Modelo,Variable,Coeficiente,Abs
+Logística L1,mean radius,0.0,0.0
+Logística L1,mean texture,0.0,0.0
+Logística L1,mean perimeter,0.0,0.0
+Logística L1,mean area,0.0,0.0
+Logística L1,mean smoothness,0.0,0.0
+Logística L1,mean compactness,0.0,0.0
+Logística L1,mean concavity,0.0,0.0
+Logística L1,mean concave points,0.7103178024053766,0.7103178024053766
+Logística L1,mean symmetry,0.0,0.0
+Logística L1,mean fractal dimension,0.0,0.0
+Logística L1,radius error,0.744294714502667,0.744294714502667
+Logística L1,texture error,0.0,0.0
+Logística L1,perimeter error,0.0,0.0
+Logística L1,area error,0.0,0.0
+Logística L1,smoothness error,0.0,0.0
+Logística L1,compactness error,0.0,0.0
+Logística L1,concavity error,0.0,0.0
+Logística L1,concave points error,0.0,0.0
+Logística L1,symmetry error,0.0,0.0
+Logística L1,fractal dimension error,-0.07773577940091092,0.07773577940091092
+Logística L1,worst radius,1.9890369002759118,1.9890369002759118
+Logística L1,worst texture,1.0569388374454445,1.0569388374454445
+Logística L1,worst perimeter,0.0,0.0
+Logística L1,worst area,1.8722097627212,1.8722097627212
+Logística L1,worst smoothness,0.6962121130037057,0.6962121130037057
+Logística L1,worst compactness,0.0,0.0
+Logística L1,worst concavity,0.405811170456986,0.405811170456986
+Logística L1,worst concave points,0.7582493033396457,0.7582493033396457
+Logística L1,worst symmetry,0.017701851944169213,0.017701851944169213
+Logística L1,worst fractal dimension,0.0,0.0
+Logística L2 (plantilla),mean radius,0.2959962565750144,0.2959962565750144
+Logística L2 (plantilla),mean texture,0.266280236837187,0.266280236837187
+Logística L2 (plantilla),mean perimeter,0.2885719712582952,0.2885719712582952
+Logística L2 (plantilla),mean area,0.2761018975782563,0.2761018975782563
+Logística L2 (plantilla),mean smoothness,0.11985085499541259,0.11985085499541259
+Logística L2 (plantilla),mean compactness,0.06765706820865801,0.06765706820865801
+Logística L2 (plantilla),mean concavity,0.245257412575195,0.245257412575195
+Logística L2 (plantilla),mean concave points,0.3124940789374649,0.3124940789374649
+Logística L2 (plantilla),mean symmetry,0.06703084653753916,0.06703084653753916
+Logística L2 (plantilla),mean fractal dimension,-0.16058576961807183,0.16058576961807183
+Logística L2 (plantilla),radius error,0.2546293346195804,0.2546293346195804
+Logística L2 (plantilla),texture error,0.0011654048122986553,0.0011654048122986553
+Logística L2 (plantilla),perimeter error,0.1830212106999072,0.1830212106999072
+Logística L2 (plantilla),area error,0.20922694917125406,0.20922694917125406
+Logística L2 (plantilla),smoothness error,0.00950157645283219,0.00950157645283219
+Logística L2 (plantilla),compactness error,-0.08777075061215953,0.08777075061215953
+Logística L2 (plantilla),concavity error,-0.024618291547432402,0.024618291547432402
+Logística L2 (plantilla),concave points error,0.06670227699813319,0.06670227699813319
+Logística L2 (plantilla),symmetry error,-0.10235245472172055,0.10235245472172055
+Logística L2 (plantilla),fractal dimension error,-0.13867884353888132,0.13867884353888132
+Logística L2 (plantilla),worst radius,0.37076683299705726,0.37076683299705726
+Logística L2 (plantilla),worst texture,0.3838973917901782,0.3838973917901782
+Logística L2 (plantilla),worst perimeter,0.34307739472842075,0.34307739472842075
+Logística L2 (plantilla),worst area,0.32678543047006353,0.32678543047006353
+Logística L2 (plantilla),worst smoothness,0.29282355336973187,0.29282355336973187
+Logística L2 (plantilla),worst compactness,0.14745992812534292,0.14745992812534292
+Logística L2 (plantilla),worst concavity,0.2653642179469945,0.2653642179469945
+Logística L2 (plantilla),worst concave points,0.36336950062773404,0.36336950062773404
+Logística L2 (plantilla),worst symmetry,0.20058590446946695,0.20058590446946695
+Logística L2 (plantilla),worst fractal dimension,0.0861807473037552,0.0861807473037552
+"Logística L2 (liblinear, control)",mean radius,0.3624533284789714,0.3624533284789714
+"Logística L2 (liblinear, control)",mean texture,0.33242490502361327,0.33242490502361327
+"Logística L2 (liblinear, control)",mean perimeter,0.34940221602883,0.34940221602883
+"Logística L2 (liblinear, control)",mean area,0.3748460918883427,0.3748460918883427
+"Logística L2 (liblinear, control)",mean smoothness,0.13393673027024908,0.13393673027024908
+"Logística L2 (liblinear, control)",mean compactness,-0.022528405826928378,0.022528405826928378
+"Logística L2 (liblinear, control)",mean concavity,0.38950516625368076,0.38950516625368076
+"Logística L2 (liblinear, control)",mean concave points,0.461677115201247,0.461677115201247
+"Logística L2 (liblinear, control)",mean symmetry,0.07164929385480209,0.07164929385480209
+"Logística L2 (liblinear, control)",mean fractal dimension,-0.2108436448748881,0.2108436448748881
+"Logística L2 (liblinear, control)",radius error,0.4666699409656703,0.4666699409656703
+"Logística L2 (liblinear, control)",texture error,0.019271241299334784,0.019271241299334784
+"Logística L2 (liblinear, control)",perimeter error,0.30005185360766096,0.30005185360766096
+"Logística L2 (liblinear, control)",area error,0.38128897234817477,0.38128897234817477
+"Logística L2 (liblinear, control)",smoothness error,0.07385190174370047,0.07385190174370047
+"Logística L2 (liblinear, control)",compactness error,-0.21093026922473646,0.21093026922473646
+"Logística L2 (liblinear, control)",concavity error,-0.03866003752404355,0.03866003752404355
+"Logística L2 (liblinear, control)",concave points error,0.018111794427222605,0.018111794427222605
+"Logística L2 (liblinear, control)",symmetry error,-0.15193986510461574,0.15193986510461574
+"Logística L2 (liblinear, control)",fractal dimension error,-0.22957975374465323,0.22957975374465323
+"Logística L2 (liblinear, control)",worst radius,0.5415999568098023,0.5415999568098023
+"Logística L2 (liblinear, control)",worst texture,0.5734009063962101,0.5734009063962101
+"Logística L2 (liblinear, control)",worst perimeter,0.4797766627114598,0.4797766627114598
+"Logística L2 (liblinear, control)",worst area,0.5136335075045773,0.5136335075045773
+"Logística L2 (liblinear, control)",worst smoothness,0.44625768916037345,0.44625768916037345
+"Logística L2 (liblinear, control)",worst compactness,0.1341029526418586,0.1341029526418586
+"Logística L2 (liblinear, control)",worst concavity,0.4009775195536898,0.4009775195536898
+"Logística L2 (liblinear, control)",worst concave points,0.49711385271403963,0.49711385271403963
+"Logística L2 (liblinear, control)",worst symmetry,0.2777779403613361,0.2777779403613361
+"Logística L2 (liblinear, control)",worst fractal dimension,0.1373169545060444,0.1373169545060444
