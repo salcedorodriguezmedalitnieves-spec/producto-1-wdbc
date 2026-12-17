@@ -1,0 +1,31 @@
+,Tipo,% faltantes,Valores distintos
+mean radius,numérica,0.0,456
+mean texture,numérica,0.0,479
+mean perimeter,numérica,0.0,522
+mean area,numérica,0.0,539
+mean smoothness,numérica,0.0,474
+mean compactness,numérica,0.0,537
+mean concavity,numérica,0.0,537
+mean concave points,numérica,0.0,542
+mean symmetry,numérica,0.0,432
+mean fractal dimension,numérica,0.0,499
+radius error,numérica,0.0,540
+texture error,numérica,0.0,519
+perimeter error,numérica,0.0,533
+area error,numérica,0.0,528
+smoothness error,numérica,0.0,547
+compactness error,numérica,0.0,541
+concavity error,numérica,0.0,533
+concave points error,numérica,0.0,507
+symmetry error,numérica,0.0,498
+fractal dimension error,numérica,0.0,545
+worst radius,numérica,0.0,457
+worst texture,numérica,0.0,511
+worst perimeter,numérica,0.0,514
+worst area,numérica,0.0,544
+worst smoothness,numérica,0.0,411
+worst compactness,numérica,0.0,529
+worst concavity,numérica,0.0,539
+worst concave points,numérica,0.0,492
+worst symmetry,numérica,0.0,500
+worst fractal dimension,numérica,0.0,535

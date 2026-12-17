@@ -1,0 +1,7 @@
+,Hiperparámetros
+Línea base,
+Logística regularizada,C=0.1
+k-NN,"n_neighbors=11, weights=distance"
+Árbol podado,"ccp_alpha=2.783e-06, max_depth=7, min_samples_leaf=13"
+Random forest,"max_features=0.2093, min_samples_leaf=7"
+Gradient boosting (HistGB),"l2_regularization=1.871, learning_rate=0.03308, max_leaf_nodes=17, min_samples_leaf=57"
