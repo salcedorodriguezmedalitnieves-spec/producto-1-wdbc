@@ -21,3 +21,10 @@ Semilla principal 2026; prueba aislada; cinco semillas de desarrollo. Adaptado d
 - K-Means con K = 2 obtuvo silueta de 0.3710 y estabilidad ARI de 0.9626; los grupos mostraron predominio benigno (90.3 %) y maligno (92.6 %), sin constituir categorías clínicas validadas.
 
 [Notebook ejecutado](notebooks/S03_Avance_no_lineal_no_supervisado.ipynb) · [Informe de interpretaciones](informes/S03_Interpretaciones.docx) · [Figuras y tablas](resultados/semana3/) · [Auditoría L1–L2](resultados/auditoria_l1_l2/)
+
+
+## Producto 2 — Estudio comparativo de modelos
+
+- Comparación de siete configuraciones en WDBC con una partición estratificada 80/20 y validación cruzada de cinco particiones.
+- El stacking obtuvo ROC-AUC medio de 0.995 ± 0.006. La regresión logística regularizada obtuvo 0.994 ± 0.006 y requirió menos tiempo de ajuste.
+- [Notebook ejecutado](notebooks/Producto2_Estudio_comparativo.ipynb) · [Informe](informes/Producto2_Informe.docx) · [Figuras y tablas](resultados/producto2/).
