@@ -12,3 +12,12 @@ Tema provisional: confirmar aprobación del foro e integrantes antes de entregar
 4. Las salidas incluyen curvas, tablas, CSV y JSON.
 
 Semilla principal 2026; prueba aislada; cinco semillas de desarrollo. Adaptado de la plantilla del docente Johann A. Ospina-Galindez (UPeU). IA: ChatGPT para adaptación, ejecución y redacción; revisión final a cargo del equipo. No es un instrumento clínico.
+
+## Semana 3 — Modelos no lineales y estructura de los datos
+
+- Se analizaron 569 muestras WDBC y 30 predictores con una partición estratificada 80/20 y validación cruzada de cinco folds (semilla 2026).
+- SVM RBF alcanzó ROC-AUC de 0.9957 en validación cruzada y 1.0000 en prueba; su ventaja frente a logística L1 (0.9950 en CV) fue marginal respecto a la variabilidad entre folds.
+- PCA conservó el 91.01 % de la varianza con siete componentes; t-SNE y UMAP mostraron separación visual parcial entre diagnósticos.
+- K-Means con K = 2 obtuvo silueta de 0.3710 y estabilidad ARI de 0.9626; los grupos mostraron predominio benigno (90.3 %) y maligno (92.6 %), sin constituir categorías clínicas validadas.
+
+[Notebook ejecutado](notebooks/S03_Avance_no_lineal_no_supervisado.ipynb) · [Informe de interpretaciones](informes/S03_Interpretaciones.docx) · [Figuras y tablas](resultados/semana3/) · [Auditoría L1–L2](resultados/auditoria_l1_l2/)
