@@ -1,0 +1,30 @@
+{
+  "n": 569,
+  "p": 30,
+  "desarrollo": 455,
+  "prueba_historica": 114,
+  "prevalencia_desarrollo": 0.37362637362637363,
+  "duplicados_exactos": 0,
+  "faltantes": 0,
+  "semilla": 2026,
+  "sklearn": "1.7.2",
+  "python": "3.12.16",
+  "costo_FN_ilustrativo": 5,
+  "costo_FP_ilustrativo": 1,
+  "prueba_historica_reevaluada": false,
+  "limitaciones": [
+    "Datos y prueba previamente explorados en P2 y semana 3; estudio de reevaluación, no validación externa nueva.",
+    "Sin fechas ni identificadores de paciente en esta exportación: no se pueden verificar grupos ni hacer validación temporal.",
+    "Composición de stacking fijada por estudio previo; CV condicional a esa decisión histórica.",
+    "Las bandas por fold son dispersión descriptiva, no intervalos de confianza independientes.",
+    "No es instrumento clínico."
+  ],
+  "alternativa_evaluacion": {
+    "metodo": "validación cruzada anidada",
+    "autorizacion": "Confirmada por la estudiante en conversación el 31/12/2026; sin constancia docente adjunta",
+    "sustituye": "exigencia de prueba nueva para esta actividad según autorización comunicada",
+    "no_afirma": "prueba histórica intacta ni validación clínica externa"
+  },
+  "instante_prediccion": "Después de extracción de las 30 características FNA, antes de ejecutar el clasificador retrospectivo",
+  "fuente_variables": "https://archive.ics.uci.edu/dataset/17/breast+cancer+wisconsin+diagnostic"
+}
